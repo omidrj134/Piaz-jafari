@@ -3315,7 +3315,7 @@
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <script src="./hls.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.20/dist/hls.min.js"></script>
     <script>
         const TMDB_BASE = 'https://api.themoviedb.org/3';
         const TMDB_IMG = 'https://image.tmdb.org/t/p';
@@ -8464,7 +8464,6 @@ const WORLD_FALLBACK_GENRES = {
         let hlsLibPromise = null;
 
         const HLS_LIB_SOURCES = [
-            './hls.min.js',
             'https://cdn.jsdelivr.net/npm/hls.js@1.5.20/dist/hls.min.js',
             'https://unpkg.com/hls.js@1.5.20/dist/hls.min.js'
         ];

@@ -11,8 +11,7 @@ const SHELL_ASSETS = [
   './manifest.json',
   './favicon.svg',
   './icon-192.png',
-  './icon-512.png',
-  './hls.min.js'
+  './icon-512.png'
 ];
 
 self.addEventListener('install', (event) => {
